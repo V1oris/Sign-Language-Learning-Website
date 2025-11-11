@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "ElmsSans";
+    src: url("src/assets/font/ElmsSans-VariableFont_wght.ttf");
+}
+
+body {
+    font-family: "ElmsSans";
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    user-select: none;
+}
